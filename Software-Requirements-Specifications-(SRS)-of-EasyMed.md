@@ -178,10 +178,10 @@ The primary risk of the system is existing similar apps in the market which prov
 * 	Admin
 ## 2.1.2 Characteristics of User Classes
  
-* **Customer: -**
+### Customer: -
 There are two types of customer in the project- General Customer & Registered Customer. General Customer should be able to search medicine of their choices sorting by medicine name, medicine company name, disease name. General Customer also should be able to select medicines from the list created from the search results in order to read description, side effects, price & other related information of a medicine. They also should be able to get the location of nearby medicine stores or pharmacies. Including these features Registered Customer should be able to get a feature of suggesting drugs based on symptoms they select. Registered Customer should also be able select medicines & add to cart from the list created based on search results in order to purchase medicines. Registered Customer can view cart before placing order. Registered Customer can get the pay on delivery service or can complete payment through bkash. Beside these, Registered Customer will able to track the placed order to get the latest status. Cancel order & refund will be available after purchasing items for Registered Customer. Registered Customer will also able to take appointment of an expert for counselling.
 
-* **Admin: - **
+### Admin: - 
 Admin has privilege of monitoring and authorization of all tasks handle by the system. An admin has the access of every function performed by the system. Admin will be able to verify payment. Admin will be able to add, delete medicines in admin section which will be added to system database & get retrieved into the main app. Admin will be able to take all kinds of reports available in the system. Admin has the right to set prices of medicines as well. Admin also has the sole right of deleting a customer. 
 
 
