@@ -1,1 +1,1 @@
-Welcome to the EasyMed wiki!
+# Welcome to the EasyMed wiki!
