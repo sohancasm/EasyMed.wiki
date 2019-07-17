@@ -12,7 +12,6 @@
 
 
 
-
 # Software Requirements Specification
 ## For
 ## EasyMed
