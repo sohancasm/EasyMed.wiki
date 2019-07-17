@@ -65,7 +65,8 @@ The primary purpose of EasyMed is to purchase medicine by just a single click an
 
 
 
-### 1.5 Risk Definition
+**1.5 Risk Definition**
+
 **•	Risk Identification:** 
 The primary risk of the system is existing similar apps in the market which provide more or less same features. Wrong or ambiguous requirements is also considered a risk. Specially if user tends to change requirements on a constant basis. Database erasing while data recovery of the system is a major risk too. Also get confirmation email instantly is a huge concern.
 
