@@ -5,5 +5,5 @@ Tools we used for this project:
 4. Diagram tool- Lucidchart (https://www.lucidchart.com/), Creately(https://creately.com/)
 5. Database tool- Firebase (https://firebase.google.com/)
 6. Documentation tool- Javadoc
-7. Unit Testing tool- JUnit
-
+7. Unit Testing tool- JUnit (https://junit.org/junit5/)
+8. Machine Learning tools- Python, Jupyter Notebook (https://jupyter.org/), Anaconda (https://www.anaconda.com/), Spyder(https://www.spyder-ide.org/)
